@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy | Panic Atlas</title>
+  <meta name="description" content="Privacy Policy for the Panic Atlas YouTube channel and its Panic Atlas publishing app.">
+  <link rel="icon" type="image/png" href="assets/favicon-64.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="./"><img src="assets/logo-256.png" alt="Panic Atlas logo"><span>Panic Atlas</span></a>
+      <nav aria-label="Main">
+        <a href="./">Home</a>
+        <a href="privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <h1 class="page">Privacy Policy</h1>
+      <p class="date">Effective 8 December 2026 &middot; Last updated 8 December 2026</p>
+
+      <p>This policy explains what information the <strong>Panic Atlas</strong> app (shown as "Panic Atlas" on Google's sign-in screen) and this website collect, how it is used, and how you can control it. "We" and "the operator" mean the operator of the Panic Atlas YouTube channel.</p>
+
+      <div class="card">
+        <strong>In short:</strong> the app is a private tool that manages one YouTube channel, Panic Atlas. It uses YouTube API Services. It uses Google user data only to upload and manage that channel's videos and to read that channel's analytics. We do not sell, rent, share or advertise with any data, we send no telemetry, and this website sets no cookies.
+      </div>
+
+      <h2>1. Who uses the app</h2>
+      <p>The Panic Atlas app is a single-user tool. Only the channel operator signs in to it, with the Google account that owns the Panic Atlas channel. It is not offered to the public and does not let anyone else sign in. If you are a viewer, the only way the app touches information about you is described in section 4 (comments).</p>
+
+      <h2>2. YouTube API Services and Google policies</h2>
+      <p>The app uses <strong>YouTube API Services</strong> (the YouTube Data API, YouTube Analytics API and YouTube Reporting API). By using the app you also agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and Google's handling of your data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+      <p>Panic Atlas's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+      <h2>3. Google user data the app accesses</h2>
+      <p>With the operator's permission, the app requests these Google permissions (scopes):</p>
+      <table>
+        <thead><tr><th>Scope</th><th>Data accessed</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td><code>https://www.googleapis.com/auth/youtube.force-ssl</code></td><td>The Panic Atlas channel's ID and title; its own videos, their metadata, privacy status and schedule; captions; playlists; comments on its own videos.</td><td>Upload private videos with thumbnail and captions, edit metadata, manage playlists, schedule approved videos, confirm the channel is the right one, read comments and post pre-written replies.</td></tr>
+          <tr><td><code>https://www.googleapis.com/auth/yt-analytics.readonly</code></td><td>The channel's analytics: views, watch time, audience retention, impressions and click-through rate.</td><td>Weekly performance report. No revenue or monetary data is requested.</td></tr>
+          <tr><td><code>https://www.googleapis.com/auth/youtube.upload</code> and <code>https://www.googleapis.com/auth/youtube.readonly</code></td><td>Same channel and video data as above, read-only, plus upload.</td><td>Only in the smaller "upload-only" mode, which replaces <code>youtube.force-ssl</code>.</td></tr>
+        </tbody>
+      </table>
+      <p>The app does not request access to Gmail, Google Drive, contacts, payments or any other Google service, and does not request YouTube revenue data. It never deletes videos, comments, captions or playlists and never changes channel settings.</p>
+
+      <h2>4. Information about viewers who comment</h2>
+      <p>If you comment on a Panic Atlas video, the app may read your public comment through the YouTube Data API, together with your public channel ID. It uses them only to choose whether to post a short, pre-written thank-you reply, to avoid replying to the same person more than once a week, and to set aside comments that need a human answer (questions, corrections, complaints) or that suggest topics for future episodes. For that it may keep the comment ID, your public channel ID and an excerpt of at most 200 characters of the comment.</p>
+      <p>Your comment is never sold, shared, used for advertising or used to build a profile of you. To have these records deleted, contact us (section 10); you can also delete your comment on YouTube.</p>
+
+      <h2>5. How data is stored and protected</h2>
+      <ul>
+        <li><strong>Sign-in tokens.</strong> The long-lived Google sign-in (refresh token) is stored only in encrypted form: either as a secret in the private cloud environment that runs the tool (Anthropic's Claude Code), where it cannot be read back after saving, or in the operating system's credential store on the operator's own computer. It is never written to files, logs or this website. Short-lived access tokens exist only in memory while a task runs, and expire after about one hour.</li>
+        <li><strong>Working records.</strong> The tool keeps small records in the operator's private project storage: which videos it uploaded and when (video IDs, titles, status, schedule), analytics summaries for the weekly report, a log of its own actions, and the comment records described in section 4. These records contain no passwords or tokens.</li>
+        <li><strong>Network.</strong> The tool connects only to Google's YouTube and OAuth servers, over encrypted HTTPS, and refuses every other destination.</li>
+        <li><strong>Access.</strong> Only the operator can access the cloud environment and project storage.</li>
+      </ul>
+
+      <h2>6. How long data is kept</h2>
+      <ul>
+        <li>Comment records (section 4): deleted within 30 days.</li>
+        <li>Video records: refreshed from YouTube whenever the tool runs, and deleted or refreshed within 30 days if they are no longer needed.</li>
+        <li>Analytics summaries: kept as long as they are useful for planning episodes, while the operator's authorization stays active. Authorization is confirmed with Google at least every 30 days.</li>
+        <li>Sign-in tokens: kept until the operator revokes them.</li>
+        <li>When access is revoked, the tool's stored YouTube data is deleted within 7 days of revocation through the app, and within 30 days of revocation through Google's security settings page.</li>
+      </ul>
+
+      <h2>7. Sharing</h2>
+      <p>We do not sell, rent, trade or share Google user data with anyone. We do not use it for advertising, and we do not use it, or allow it to be used, to develop, improve or train generalized artificial intelligence or machine-learning models. Data passes only through the service providers needed to run the tool and this website:</p>
+      <ul>
+        <li><strong>Google / YouTube</strong>, which provides the APIs.</li>
+        <li><strong>Anthropic</strong>, whose Claude Code cloud service hosts the automated tool and carries its encrypted network traffic to Google.</li>
+        <li><strong>GitHub</strong>, which hosts this website (see section 8).</li>
+      </ul>
+      <p>We may disclose information if the law requires it.</p>
+
+      <h2>8. This website</h2>
+      <p>This website is a static site hosted on GitHub Pages. It has no sign-in, no forms, no advertising, no analytics and no tracking, and it sets no cookies or other device storage. GitHub, as the host, may log visitors' IP addresses for security purposes; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+
+      <h2>9. Revoking access and deleting data</h2>
+      <p>The channel's Google account owner can revoke the app's access at any time:</p>
+      <ul>
+        <li>In the Google security settings page: <a href="https://security.google.com/settings/security/permissions">security.google.com/settings/security/permissions</a> (also reachable at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>). Choose "Panic Atlas" and remove its access. For a YouTube Brand Account, check the Brand Account's permissions too.</li>
+        <li>With the tool's own <code>auth revoke</code> command, which asks Google to revoke the sign-in and deletes the stored tokens.</li>
+      </ul>
+      <p>Revoking stops all access immediately. Stored data is then deleted as described in section 6. Anyone can also ask us to delete data about them by contacting us; we will do so within 7 days.</p>
+
+      <h2>10. Contact</h2>
+      <p>Questions or complaints about privacy or this app: <a href="mailto:panicatlas.contact@gmail.com">panicatlas.contact@gmail.com</a></p>
+
+      <h2>11. Children</h2>
+      <p>The app and this website are not directed to children, and the app collects no information from children.</p>
+
+      <h2>12. Changes</h2>
+      <p>If this policy changes, the new version will be posted on this page with a new "Last updated" date. If a change widens how Google user data is used, the app will ask for consent again first.</p>
+    </div>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <a href="./">Home</a><a href="terms.html">Terms of Use</a><a href="https://www.youtube.com/@PanicAtlas">YouTube</a>
+      <p>&copy; 2026 Panic Atlas. YouTube is a trademark of Google LLC. Panic Atlas is not affiliated with or endorsed by Google or YouTube.</p>
+    </div>
+  </footer>
+</body>
+</html>
